@@ -117,7 +117,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/react/ffffff" /><img src="https://cdn.simpleicons.org/react/000000" width="30" height="30" alt="React" title="React" /></picture>&nbsp;&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/ffffff" /><img src="https://cdn.simpleicons.org/nextdotjs/000000" width="30" height="30" alt="Next.js" title="Next.js" /></picture>&nbsp;&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vite/ffffff" /><img src="https://cdn.simpleicons.org/vite/000000" width="30" height="30" alt="Vite" title="Vite" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/animedotjs/ffffff" /><img src="https://cdn.simpleicons.org/animedotjs/000000" width="30" height="30" alt="Anime.js" title="Anime.js" /></picture>&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/threedotjs/ffffff" /><img src="https://cdn.simpleicons.org/threedotjs/000000" width="30" height="30" alt="Three.js" title="Three.js" /></picture>&nbsp;&nbsp;
     </td>
   </tr>
   <tr>
@@ -125,7 +125,6 @@
     <td>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/go/ffffff" /><img src="https://cdn.simpleicons.org/go/000000" width="30" height="30" alt="Go" title="Go" /></picture>&nbsp;&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/kotlin/ffffff" /><img src="https://cdn.simpleicons.org/kotlin/000000" width="30" height="30" alt="Kotlin" title="Kotlin" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/c/ffffff" /><img src="https://cdn.simpleicons.org/c/000000" width="30" height="30" alt="C" title="C" /></picture>&nbsp;&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/gnubash/ffffff" /><img src="https://cdn.simpleicons.org/gnubash/000000" width="30" height="30" alt="Shell" title="Shell" /></picture>&nbsp;&nbsp;
     </td>
   </tr>

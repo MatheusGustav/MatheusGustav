@@ -4,8 +4,8 @@
 
 <a href="https://wa.me/5527996240725">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&center=true&vCenter=true&width=720&height=40&repeat=true&lines=Construo%20sites%2C%20aplicativos%20e%20automa%C3%A7%C3%B5es;Laravel%20%C2%B7%20PHP%20%C2%B7%20MySQL%20%C2%B7%20Queues;Python%20%C2%B7%20IA;TypeScript%20%C2%B7%20Deno%20%C2%B7%20C%2B%2B;Bora%20tirar%20sua%20ideia%20do%20papel%3F&color=FFFFFF" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&center=true&vCenter=true&width=720&height=40&repeat=true&lines=Construo%20sites%2C%20aplicativos%20e%20automa%C3%A7%C3%B5es;Laravel%20%C2%B7%20PHP%20%C2%B7%20MySQL%20%C2%B7%20Queues;Python%20%C2%B7%20IA;TypeScript%20%C2%B7%20Deno%20%C2%B7%20C%2B%2B;Bora%20tirar%20sua%20ideia%20do%20papel%3F&color=000000" alt="Construo sites, aplicativos e automações" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&center=true&vCenter=true&width=720&height=40&repeat=true&lines=Sistemas%20web%20de%20ponta%20a%20ponta;IA%2C%20automa%C3%A7%C3%A3o%20e%20integra%C3%A7%C3%B5es;DevOps%20e%20orquestra%C3%A7%C3%A3o%20de%20agentes;Bora%20tirar%20sua%20ideia%20do%20papel%3F&color=FFFFFF" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&center=true&vCenter=true&width=720&height=40&repeat=true&lines=Sistemas%20web%20de%20ponta%20a%20ponta;IA%2C%20automa%C3%A7%C3%A3o%20e%20integra%C3%A7%C3%B5es;DevOps%20e%20orquestra%C3%A7%C3%A3o%20de%20agentes;Bora%20tirar%20sua%20ideia%20do%20papel%3F&color=000000" alt="Sistemas web de ponta a ponta" />
 </picture>
 </a>
 
@@ -13,9 +13,10 @@
 
 <img src="https://img.shields.io/badge/Laravel-000000?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
 <img src="https://img.shields.io/badge/PHP-000000?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-<img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
 <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 <img src="https://komarev.com/ghpvc/?username=MatheusGustav&label=visitas&color=000000&style=flat-square" alt="visitas" />
 
 </div>
@@ -116,16 +117,15 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/react/ffffff" /><img src="https://cdn.simpleicons.org/react/000000" width="30" height="30" alt="React" title="React" /></picture>&nbsp;&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/ffffff" /><img src="https://cdn.simpleicons.org/nextdotjs/000000" width="30" height="30" alt="Next.js" title="Next.js" /></picture>&nbsp;&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vite/ffffff" /><img src="https://cdn.simpleicons.org/vite/000000" width="30" height="30" alt="Vite" title="Vite" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/alpinedotjs/ffffff" /><img src="https://cdn.simpleicons.org/alpinedotjs/000000" width="30" height="30" alt="Alpine.js" title="Alpine.js" /></picture>&nbsp;&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/animedotjs/ffffff" /><img src="https://cdn.simpleicons.org/animedotjs/000000" width="30" height="30" alt="Anime.js" title="Anime.js" /></picture>&nbsp;&nbsp;
     </td>
   </tr>
   <tr>
     <td align="right"><b>Outras linguagens</b></td>
     <td>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/go/ffffff" /><img src="https://cdn.simpleicons.org/go/000000" width="30" height="30" alt="Go" title="Go" /></picture>&nbsp;&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/kotlin/ffffff" /><img src="https://cdn.simpleicons.org/kotlin/000000" width="30" height="30" alt="Kotlin" title="Kotlin" /></picture>&nbsp;&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/c/ffffff" /><img src="https://cdn.simpleicons.org/c/000000" width="30" height="30" alt="C" title="C" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/cplusplus/ffffff" /><img src="https://cdn.simpleicons.org/cplusplus/000000" width="30" height="30" alt="C++" title="C++" /></picture>&nbsp;&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/gnubash/ffffff" /><img src="https://cdn.simpleicons.org/gnubash/000000" width="30" height="30" alt="Shell" title="Shell" /></picture>&nbsp;&nbsp;
     </td>
   </tr>
@@ -135,8 +135,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/ffffff" /><img src="https://cdn.simpleicons.org/git/000000" width="30" height="30" alt="Git" title="Git" /></picture>&nbsp;&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/githubactions/ffffff" /><img src="https://cdn.simpleicons.org/githubactions/000000" width="30" height="30" alt="GitHub Actions" title="GitHub Actions" /></picture>&nbsp;&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/docker/ffffff" /><img src="https://cdn.simpleicons.org/docker/000000" width="30" height="30" alt="Docker" title="Docker" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/kubernetes/ffffff" /><img src="https://cdn.simpleicons.org/kubernetes/000000" width="30" height="30" alt="Kubernetes" title="Kubernetes" /></picture>&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/n8n/ffffff" /><img src="https://cdn.simpleicons.org/n8n/000000" width="30" height="30" alt="n8n" title="n8n" /></picture>&nbsp;&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/cloudflare/ffffff" /><img src="https://cdn.simpleicons.org/cloudflare/000000" width="30" height="30" alt="Cloudflare" title="Cloudflare" /></picture>&nbsp;&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/linux/ffffff" /><img src="https://cdn.simpleicons.org/linux/000000" width="30" height="30" alt="Linux" title="Linux" /></picture>&nbsp;&nbsp;
     </td>
@@ -174,7 +172,7 @@
 <br/>
 
 <a href="https://wa.me/5527996240725"><img src="https://img.shields.io/badge/WhatsApp-000000?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-<a href="https://www.instagram.com/matheus.extends"><img src="https://img.shields.io/badge/%40matheus.extends-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="@matheus.extends" /></a>
+<a href="https://www.instagram.com/matheus.merge"><img src="https://img.shields.io/badge/%40matheus.merge-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="@matheus.merge" /></a>
 <a href="mailto:matheusgustav.dev@gmail.com"><img src="https://img.shields.io/badge/E-mail-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 
 <br/><br/>

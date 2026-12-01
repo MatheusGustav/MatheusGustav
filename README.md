@@ -22,18 +22,13 @@
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:000000%2C100:3a3a3a&height=42&section=header&text=Projetos%20que%20eu%20trabalho%20hoje&fontSize=20&fontColor=ffffff&fontAlign=50&fontAlignY=55" /><img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=42&section=header&text=Projetos%20que%20eu%20trabalho%20hoje&fontSize=20&fontColor=ffffff&fontAlign=50&fontAlignY=55" width="100%" alt="Projetos que eu trabalho hoje" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:000000%2C100:3a3a3a&height=42&section=header&text=Na%20MUPER%C2%AE&fontSize=20&fontColor=ffffff&fontAlign=50&fontAlignY=55" /><img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=42&section=header&text=Na%20MUPER%C2%AE&fontSize=20&fontColor=ffffff&fontAlign=50&fontAlignY=55" width="100%" alt="Na MUPER®" /></picture>
 
 <div align="center">
 
-### [Mestre Oficina](https://mestreoficina.com.br)
-*Sistema de gestão para oficinas mecânicas: ordem de serviço digital, lembretes automáticos no WhatsApp e nota fiscal em 1 clique.*
-
-<img src="assets/medalha-commits.svg" width="150" alt="Commits no Mestre Oficina" />
+<img src="assets/medalha-commits.svg" width="150" alt="Commits na MUPER" />
 <img src="assets/medalha-funcionalidades.svg" width="150" alt="Novas funcionalidades" />
 <img src="assets/medalha-correcoes.svg" width="150" alt="Correções" />
-
-<a href="https://mestreoficina.com.br"><img src="https://img.shields.io/badge/mestreoficina.com.br-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="mestreoficina.com.br" /></a>
 
 </div>
 

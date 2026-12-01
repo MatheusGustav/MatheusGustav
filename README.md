@@ -41,14 +41,14 @@
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/MatheusGustav/mister">mister</a></h3>
-<img src="https://img.shields.io/badge/Python-000000?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/IA-000000?style=flat-square" alt="IA" />
-<p><em>Assistente pessoal com IA que roda no terminal.</em></p>
+<img src="https://img.shields.io/badge/Go-000000?style=flat-square" alt="Go" /> <img src="https://img.shields.io/badge/IA-000000?style=flat-square" alt="IA" /> <img src="https://img.shields.io/badge/em%20desenvolvimento-000000?style=flat-square" alt="em desenvolvimento" />
+<p><em>Orquestrador de agentes de IA no terminal. Foco em otimização: agentes trabalhando juntos sem desperdiçar máquina nem contexto.</em></p>
 <ul>
-<li>A IA escolhe o que fazer; ferramentas escritas em código executam</li>
-<li>Ação perigosa só roda depois que eu confirmo</li>
-<li>Memória com busca por significado, com embeddings locais</li>
-<li>Até 4 ações por resposta, com detector de loop</li>
-<li>Manda arquivos pro celular usando o ekodide</li>
+<li>O agente principal divide a tarefa entre threads, cada uma na sua cópia do projeto</li>
+<li>Thread pode parar no meio da tarefa para tirar dúvida com o agente principal</li>
+<li>Ferramentas que só leem rodam em paralelo; as que alteram, uma por vez</li>
+<li>Um servidor de embedding, um navegador e uma fila de build divididos entre todos os agentes</li>
+<li>Memória buscada por significado e contexto resumido sozinho quando passa do limite</li>
 </ul>
 </td>
 <td width="50%" valign="top">

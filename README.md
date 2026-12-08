@@ -171,7 +171,7 @@
 <br/>
 
 <a href="https://wa.me/5527996240725"><img src="https://img.shields.io/badge/WhatsApp-000000?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-<a href="https://www.instagram.com/matheus.merge"><img src="https://img.shields.io/badge/%40matheus.merge-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="@matheus.merge" /></a>
+<a href="https://www.instagram.com/matheus.devops"><img src="https://img.shields.io/badge/%40matheus.devops-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="@matheus.devops" /></a>
 <a href="mailto:matheusgustav.dev@gmail.com"><img src="https://img.shields.io/badge/E-mail-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 
 <br/><br/>
